@@ -1,5 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="8" fill="#0F172A"/>
-  <path d="M9 10.5H23M9 16H19M9 21.5H15" stroke="#F8FAFC" stroke-width="2.2" stroke-linecap="round"/>
-  <circle cx="21.5" cy="20.5" r="2.5" fill="#2563EB"/>
+  <defs>
+    <linearGradient id="logo-bg" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4F46E5"/>
+      <stop offset="0.5" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#DB2777"/>
+    </linearGradient>
+    <linearGradient id="dot-grad" x1="19" y1="18" x2="24" y2="23" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="9" fill="url(#logo-bg)"/>
+  <path d="M9 10.5H23M9 16H19M9 21.5H15" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="21.5" cy="20.5" r="2.5" fill="url(#dot-grad)"/>
 </svg>
