@@ -256,7 +256,7 @@ export function renderBudgetView(transactions, monthKey, budgetLimit) {
           return `
             <div class="breakdown-row">
               <div class="breakdown-row-head">
-                <span class="breakdown-cat-name">${escapeHtml(item.category)}</span>
+                <span class="cat-badge cat-${escapeHtml(item.category)}">${escapeHtml(item.category)}</span>
                 <span class="breakdown-cat-stats tabular-nums">
                   <span>${formatCurrency(item.amount)}</span>
                   <span class="text-muted">· ${escapeHtml(budgetShare)}</span>

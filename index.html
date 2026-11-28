@@ -361,28 +361,34 @@
             </div>
 
             <div class="kpi-grid kpi-grid-3">
-              <article class="kpi-card">
+              <article class="kpi-card kpi-card-savings">
                 <div class="kpi-header">
                   <span class="kpi-label">Total Savings</span>
-                  <i data-lucide="piggy-bank" class="kpi-icon" aria-hidden="true"></i>
+                  <div class="kpi-icon-wrap kpi-icon-wrap-savings">
+                    <i data-lucide="piggy-bank" class="kpi-icon" aria-hidden="true"></i>
+                  </div>
                 </div>
                 <p id="analytics-total-savings" class="kpi-value tabular-nums">₹0.00</p>
                 <p id="analytics-savings-rate" class="kpi-meta">0.0% savings rate</p>
               </article>
 
-              <article class="kpi-card">
+              <article class="kpi-card kpi-card-top-category">
                 <div class="kpi-header">
                   <span class="kpi-label">Highest Spending Category</span>
-                  <i data-lucide="flame" class="kpi-icon kpi-icon-expense" aria-hidden="true"></i>
+                  <div class="kpi-icon-wrap kpi-icon-wrap-top-category">
+                    <i data-lucide="flame" class="kpi-icon" aria-hidden="true"></i>
+                  </div>
                 </div>
                 <p id="analytics-top-category" class="kpi-value">—</p>
                 <p id="analytics-top-category-meta" class="kpi-meta">No expenses recorded</p>
               </article>
 
-              <article class="kpi-card">
+              <article class="kpi-card kpi-card-average">
                 <div class="kpi-header">
                   <span class="kpi-label">Average Expense</span>
-                  <i data-lucide="calculator" class="kpi-icon" aria-hidden="true"></i>
+                  <div class="kpi-icon-wrap kpi-icon-wrap-average">
+                    <i data-lucide="calculator" class="kpi-icon" aria-hidden="true"></i>
+                  </div>
                 </div>
                 <p id="analytics-avg-expense" class="kpi-value tabular-nums">₹0.00</p>
                 <p id="analytics-expense-count" class="kpi-meta">Across 0 expense transactions</p>
@@ -494,19 +500,19 @@
                 </div>
 
                 <div class="budget-metrics-grid">
-                  <div class="budget-metric-box">
+                  <div class="budget-metric-box budget-box-limit">
                     <span class="kpi-label">Monthly Budget</span>
                     <strong id="budget-total-limit" class="budget-metric-val tabular-nums">₹0.00</strong>
                   </div>
-                  <div class="budget-metric-box">
+                  <div class="budget-metric-box budget-box-spent">
                     <span class="kpi-label">Total Spent</span>
                     <strong id="budget-total-spent" class="budget-metric-val tabular-nums text-expense">₹0.00</strong>
                   </div>
-                  <div class="budget-metric-box">
+                  <div class="budget-metric-box budget-box-remaining">
                     <span class="kpi-label">Remaining Balance</span>
                     <strong id="budget-remaining" class="budget-metric-val tabular-nums">₹0.00</strong>
                   </div>
-                  <div class="budget-metric-box">
+                  <div class="budget-metric-box budget-box-usage">
                     <span class="kpi-label">Budget Usage</span>
                     <strong id="budget-utilization" class="budget-metric-val tabular-nums">0.0%</strong>
                   </div>

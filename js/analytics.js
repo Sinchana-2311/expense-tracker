@@ -183,7 +183,7 @@ export function renderAnalyticsView(transactions, selectedPeriod = 'all') {
           return `
             <div class="breakdown-row">
               <div class="breakdown-row-head">
-                <span class="breakdown-cat-name">${escapeHtml(item.category)}</span>
+                <span class="cat-badge cat-${escapeHtml(item.category)}">${escapeHtml(item.category)}</span>
                 <span class="breakdown-cat-stats tabular-nums">
                   <span>${formatCurrency(item.amount)}</span>
                   <span class="text-muted">· ${item.percentage.toFixed(1)}% (${item.count})</span>
@@ -218,15 +218,15 @@ function renderAnalyticsCharts(analytics) {
           {
             label: 'Income',
             data: analytics.monthlyComparison.income,
-            backgroundColor: '#15803D',
-            borderRadius: 4,
+            backgroundColor: '#10B981',
+            borderRadius: 6,
             maxBarThickness: 30,
           },
           {
             label: 'Expenses',
             data: analytics.monthlyComparison.expenses,
-            backgroundColor: '#B91C1C',
-            borderRadius: 4,
+            backgroundColor: '#F43F5E',
+            borderRadius: 6,
             maxBarThickness: 30,
           },
         ],
@@ -284,11 +284,11 @@ function renderAnalyticsCharts(analytics) {
           {
             label: 'Daily Expense',
             data: analytics.spendingDistribution.values,
-            borderColor: '#1D4ED8',
-            backgroundColor: 'rgba(29, 78, 216, 0.08)',
-            borderWidth: 2,
-            pointRadius: 3.5,
-            pointBackgroundColor: '#1D4ED8',
+            borderColor: '#6366F1',
+            backgroundColor: 'rgba(99, 102, 241, 0.12)',
+            borderWidth: 2.5,
+            pointRadius: 4,
+            pointBackgroundColor: '#8B5CF6',
             tension: 0.25,
             fill: true,
           },
