@@ -264,7 +264,7 @@ function renderAnalyticsCharts(analytics) {
             ticks: {
               color: '#64748B',
               font: { family: 'JetBrains Mono', size: 11 },
-              callback: (val) => `$${Number(val).toLocaleString()}`,
+              callback: (val) => `₹${Number(val).toLocaleString('en-IN')}`,
             },
           },
         },
@@ -316,7 +316,7 @@ function renderAnalyticsCharts(analytics) {
             ticks: {
               color: '#64748B',
               font: { family: 'JetBrains Mono', size: 11 },
-              callback: (val) => `$${Number(val).toLocaleString()}`,
+              callback: (val) => `₹${Number(val).toLocaleString('en-IN')}`,
             },
           },
         },

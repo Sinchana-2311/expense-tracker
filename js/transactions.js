@@ -33,9 +33,9 @@ export function getAllCategories() {
 
 export function formatCurrency(amount) {
   const num = Number(amount || 0);
-  const absFormatted = new Intl.NumberFormat('en-US', {
+  const absFormatted = new Intl.NumberFormat('en-IN', {
     style: 'currency',
-    currency: 'USD',
+    currency: 'INR',
     minimumFractionDigits: 2,
     maximumFractionDigits: 2,
   }).format(Math.abs(num));

@@ -105,7 +105,7 @@ test('filtering and sorting transactions work across search, type, category, and
   const sortedNumeric = sortTransactions(numericIdItems, 'date-desc');
   assert.equal(sortedNumeric[0].id, 2);
 
-  assert.equal(formatCurrency(-45.5), '-$45.50');
+  assert.equal(formatCurrency(-45.5), '-₹45.50');
 });
 
 test('dashboard calculations compute Total Balance = Total Income - Total Expenses', () => {
