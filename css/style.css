@@ -177,10 +177,13 @@ button {
 }
 
 .brand-name {
-  font-size: 16px;
-  font-weight: 700;
+  font-size: 17px;
+  font-weight: 800;
   letter-spacing: -0.02em;
   white-space: nowrap;
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #db2777 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .sidebar-nav {
@@ -220,10 +223,14 @@ button {
 }
 
 .nav-item.is-active {
-  background-color: var(--bg-subtle);
-  color: var(--text-primary);
-  font-weight: 600;
-  border-color: var(--border-hairline);
+  background: linear-gradient(135deg, rgba(79, 70, 229, 0.1) 0%, rgba(124, 58, 237, 0.1) 100%);
+  color: #4f46e5;
+  font-weight: 700;
+  border-color: rgba(79, 70, 229, 0.25);
+}
+
+.nav-item.is-active svg {
+  color: #4f46e5;
 }
 
 .sidebar-footer {
@@ -237,11 +244,16 @@ button {
 .sidebar-summary {
   display: flex;
   flex-direction: column;
-  gap: 2px;
-  padding: 10px 12px;
-  background-color: var(--bg-canvas);
-  border: 1px solid var(--border-hairline);
+  gap: 3px;
+  padding: 12px 14px;
+  background: linear-gradient(135deg, #eff6ff 0%, #f5f3ff 100%);
+  border: 1px solid #c7d2fe;
   border-radius: var(--radius-sm);
+}
+
+.sidebar-summary-value {
+  color: #4338ca;
+  font-weight: 800;
 }
 
 .sidebar-summary-label {
@@ -379,12 +391,16 @@ button {
 }
 
 .btn-primary {
-  background-color: var(--accent-primary);
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #db2777 100%);
   color: #ffffff;
+  border: none;
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.3);
 }
 
 .btn-primary:hover {
-  background-color: var(--accent-primary-hover);
+  background: linear-gradient(135deg, #4338ca 0%, #6d28d9 50%, #be185d 100%);
+  box-shadow: 0 6px 18px rgba(79, 70, 229, 0.4);
+  transform: translateY(-1px);
 }
 
 .btn-secondary {
@@ -502,6 +518,32 @@ button {
   display: flex;
   flex-direction: column;
   gap: 6px;
+  transition: transform 150ms ease, box-shadow 150ms ease, border-color 150ms ease;
+}
+
+.kpi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+}
+
+.kpi-card-balance {
+  background: linear-gradient(145deg, #ffffff 0%, #f0fdf4 100%);
+  border-color: #a7f3d0;
+}
+
+.kpi-card-income {
+  background: linear-gradient(145deg, #ffffff 0%, #ecfdf5 100%);
+  border-color: #bbf7d0;
+}
+
+.kpi-card-expense {
+  background: linear-gradient(145deg, #ffffff 0%, #fff1f2 100%);
+  border-color: #fecdd3;
+}
+
+.kpi-card-monthly {
+  background: linear-gradient(145deg, #ffffff 0%, #faf5ff 100%);
+  border-color: #e9d5ff;
 }
 
 .kpi-header {
@@ -511,10 +553,25 @@ button {
   gap: 8px;
 }
 
+.kpi-icon-wrap {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.kpi-icon-wrap-balance { background: #dcfce7; color: #059669; }
+.kpi-icon-wrap-income { background: #d1fae5; color: #10b981; }
+.kpi-icon-wrap-expense { background: #ffe4e6; color: #f43f5e; }
+.kpi-icon-wrap-monthly { background: #f3e8ff; color: #a855f7; }
+
 .kpi-label {
   font-size: 12.5px;
-  font-weight: 500;
-  color: var(--text-muted);
+  font-weight: 600;
+  color: var(--text-secondary);
 }
 
 .kpi-icon {
@@ -1080,7 +1137,68 @@ button {
   display: flex;
   flex-direction: column;
   gap: 4px;
+  transition: transform 150ms ease, box-shadow 150ms ease;
 }
+
+.budget-metric-box:hover {
+  transform: translateY(-1px);
+}
+
+.budget-box-limit {
+  background: linear-gradient(135deg, #eff6ff 0%, #f0fdf4 100%);
+  border-color: #bfdbfe;
+}
+
+.budget-box-spent {
+  background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%);
+  border-color: #fecdd3;
+}
+
+.budget-box-remaining {
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+  border-color: #bbf7d0;
+}
+
+.budget-box-usage {
+  background: linear-gradient(135deg, #faf5ff 0%, #ede9fe 100%);
+  border-color: #ddd6fe;
+}
+
+/* Category Badges */
+.cat-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.cat-Food { background-color: #ffedd5; color: #c2410c; border: 1px solid #fed7aa; }
+.cat-Housing { background-color: #e0e7ff; color: #3730a3; border: 1px solid #c7d2fe; }
+.cat-Transport { background-color: #e0f2fe; color: #0369a1; border: 1px solid #bae6fd; }
+.cat-Utilities { background-color: #f3e8ff; color: #7e22ce; border: 1px solid #e9d5ff; }
+.cat-Healthcare { background-color: #ccfbf1; color: #0f766e; border: 1px solid #99f6e4; }
+.cat-Entertainment { background-color: #fce7f3; color: #be185d; border: 1px solid #fbcfe8; }
+.cat-Shopping { background-color: #fae8ff; color: #a21caf; border: 1px solid #f5d0fe; }
+.cat-Salary { background-color: #dcfce7; color: #15803d; border: 1px solid #bbf7d0; }
+.cat-Freelance { background-color: #ede9fe; color: #6d28d9; border: 1px solid #ddd6fe; }
+.cat-Investments { background-color: #ecfeff; color: #0e7490; border: 1px solid #a5f3fc; }
+.cat-Other { background-color: #f1f5f9; color: #475569; border: 1px solid #e2e8f0; }
+
+.type-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 6px;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.type-income { background-color: #dcfce7; color: #15803d; border: 1px solid #bbf7d0; }
+.type-expense { background-color: #ffe4e6; color: #e11d48; border: 1px solid #fecdd3; }
 
 .budget-metric-val {
   font-size: 18px;

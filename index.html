@@ -130,37 +130,45 @@
           <!-- View 1: Dashboard -->
           <section id="view-dashboard" class="view is-active" aria-label="Dashboard">
             <div class="kpi-grid" aria-label="Financial summary">
-              <article class="kpi-card">
+              <article class="kpi-card kpi-card-balance">
                 <div class="kpi-header">
                   <span class="kpi-label">Total Balance</span>
-                  <i data-lucide="landmark" class="kpi-icon" aria-hidden="true"></i>
+                  <div class="kpi-icon-wrap kpi-icon-wrap-balance">
+                    <i data-lucide="landmark" class="kpi-icon" aria-hidden="true"></i>
+                  </div>
                 </div>
                 <p id="kpi-balance" class="kpi-value tabular-nums">₹0.00</p>
                 <p id="kpi-balance-meta" class="kpi-meta">Total income minus total expenses</p>
               </article>
 
-              <article class="kpi-card">
+              <article class="kpi-card kpi-card-income">
                 <div class="kpi-header">
                   <span class="kpi-label">Total Income</span>
-                  <i data-lucide="trending-up" class="kpi-icon kpi-icon-income" aria-hidden="true"></i>
+                  <div class="kpi-icon-wrap kpi-icon-wrap-income">
+                    <i data-lucide="trending-up" class="kpi-icon" aria-hidden="true"></i>
+                  </div>
                 </div>
                 <p id="kpi-income" class="kpi-value tabular-nums text-income">₹0.00</p>
                 <p id="kpi-income-meta" class="kpi-meta">0 recorded inflows</p>
               </article>
 
-              <article class="kpi-card">
+              <article class="kpi-card kpi-card-expense">
                 <div class="kpi-header">
                   <span class="kpi-label">Total Expenses</span>
-                  <i data-lucide="trending-down" class="kpi-icon kpi-icon-expense" aria-hidden="true"></i>
+                  <div class="kpi-icon-wrap kpi-icon-wrap-expense">
+                    <i data-lucide="trending-down" class="kpi-icon" aria-hidden="true"></i>
+                  </div>
                 </div>
                 <p id="kpi-expenses" class="kpi-value tabular-nums text-expense">₹0.00</p>
                 <p id="kpi-expenses-meta" class="kpi-meta">0 recorded outflows</p>
               </article>
 
-              <article class="kpi-card">
+              <article class="kpi-card kpi-card-monthly">
                 <div class="kpi-header">
                   <span class="kpi-label">Monthly Spending</span>
-                  <i data-lucide="calendar" class="kpi-icon" aria-hidden="true"></i>
+                  <div class="kpi-icon-wrap kpi-icon-wrap-monthly">
+                    <i data-lucide="calendar" class="kpi-icon" aria-hidden="true"></i>
+                  </div>
                 </div>
                 <p id="kpi-monthly-spending" class="kpi-value tabular-nums">₹0.00</p>
                 <p id="kpi-monthly-meta" class="kpi-meta">Current month outflows</p>
@@ -183,19 +191,19 @@
               </div>
 
               <div class="budget-metrics-grid" style="margin-bottom: 14px;">
-                <div class="budget-metric-box">
+                <div class="budget-metric-box budget-box-limit">
                   <span class="kpi-label">Monthly Budget</span>
                   <strong id="dashboard-budget-limit" class="budget-metric-val tabular-nums">₹0.00</strong>
                 </div>
-                <div class="budget-metric-box">
+                <div class="budget-metric-box budget-box-spent">
                   <span class="kpi-label">Total Spent</span>
                   <strong id="dashboard-budget-spent" class="budget-metric-val tabular-nums text-expense">₹0.00</strong>
                 </div>
-                <div class="budget-metric-box">
+                <div class="budget-metric-box budget-box-remaining">
                   <span class="kpi-label">Remaining Balance</span>
                   <strong id="dashboard-budget-remaining" class="budget-metric-val tabular-nums">₹0.00</strong>
                 </div>
-                <div class="budget-metric-box">
+                <div class="budget-metric-box budget-box-usage">
                   <span class="kpi-label">Budget Usage</span>
                   <strong id="dashboard-budget-percent" class="budget-metric-val tabular-nums">0.0%</strong>
                 </div>

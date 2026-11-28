@@ -300,8 +300,8 @@ export function renderTransactionsView(transactions, filterState) {
             <div class="tx-cell-title">${safeTitle}</div>
             ${safeDesc}
           </td>
-          <td data-label="Category">${escapeHtml(tx.category)}</td>
-          <td data-label="Type" class="${amountClass}">${typeLabel}</td>
+          <td data-label="Category"><span class="cat-badge cat-${escapeHtml(tx.category)}">${escapeHtml(tx.category)}</span></td>
+          <td data-label="Type"><span class="type-badge type-${tx.type}">${typeLabel}</span></td>
           <td data-label="Amount" class="text-right tx-cell-amount tabular-nums ${amountClass}">
             ${sign}${formatCurrency(tx.amount)}
           </td>

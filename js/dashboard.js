@@ -8,14 +8,14 @@ import { formatCurrency, formatDateDisplay, formatMonthLabel, sortTransactions }
 import { calculateBudgetStatus } from './budget.js';
 
 export const CATEGORY_COLORS = [
-  '#1D4ED8',
-  '#0F766E',
-  '#D97706',
-  '#7C3AED',
-  '#0284C7',
-  '#BE185D',
-  '#475569',
-  '#65A30D',
+  '#6366F1', // Indigo
+  '#EC4899', // Pink
+  '#10B981', // Emerald
+  '#F59E0B', // Amber
+  '#06B6D4', // Cyan
+  '#8B5CF6', // Purple
+  '#F97316', // Orange
+  '#14B8A6', // Teal
 ];
 
 let overviewChartInstance = null;
@@ -261,7 +261,7 @@ export function renderDashboardView(transactions, currentMonth, budgetLimit) {
               <div class="recent-main">
                 <div class="recent-title">${escapeHtml(tx.title)}</div>
                 <div class="recent-meta">
-                  <span>${escapeHtml(tx.category)}</span>
+                  <span class="cat-badge cat-${escapeHtml(tx.category)}">${escapeHtml(tx.category)}</span>
                   <span aria-hidden="true">·</span>
                   <span>${escapeHtml(formatDateDisplay(tx.date))}</span>
                 </div>
@@ -296,15 +296,15 @@ function renderDashboardCharts(transactions, currentMonth) {
           {
             label: 'Income',
             data: series.income,
-            backgroundColor: '#15803D',
-            borderRadius: 4,
+            backgroundColor: '#10B981',
+            borderRadius: 6,
             maxBarThickness: 28,
           },
           {
             label: 'Expenses',
             data: series.spending,
-            backgroundColor: '#0F172A',
-            borderRadius: 4,
+            backgroundColor: '#F43F5E',
+            borderRadius: 6,
             maxBarThickness: 28,
           },
         ],
